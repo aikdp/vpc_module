@@ -14,3 +14,15 @@ output "default_vpc_info"{
 output "default_main_rtb_id"{
     value = data.aws_vpc.default.main_route_table_id
 }
+
+output "public_subnet_ids"{
+    value = aws_subnet.public[*].id
+}
+
+output "private_subnet_ids"{
+    value = aws_subnet.private[*].id
+}
+
+output "database_subnet_ids"{
+    value = aws_subnet.database[*].id
+}
